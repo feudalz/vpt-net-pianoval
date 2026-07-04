@@ -1,0 +1,25 @@
+claim,value,source,manuscript_location,notes
+Transformer-based PPAN/VideoMAE reimplementation PianoYT precision/recall/F1,"P=77.43, R=70.4, F1=73.74",publication/results/thesis_results.csv,Tables 3 and 4,prev/thesis_text.txt lines 809-833
+Sight to Sound reimplementation PianoYT precision/recall/F1,"P=74.89, R=60.69, F1=67.05",publication/results/thesis_results.csv,Tables 3 and 4,prev/thesis_text.txt lines 809-833
+Audeo reimplementation PianoYT precision/recall/F1,"P=71.38, R=62.6, F1=66.7",publication/results/thesis_results.csv,Tables 3 and 4,prev/thesis_text.txt lines 809-833
+VPT-Net stage 1 PianoYT precision/recall/F1,"P=79.8, R=71.18, F1=75.24",publication/results/thesis_results.csv,Tables 3 and 4,prev/thesis_text.txt lines 809-833
+VPT-Net final PianoYT precision/recall/F1,"P=81.7, R=71.77, F1=76.41",publication/results/thesis_results.csv,Tables 3 and 4,prev/thesis_text.txt lines 809-833
+Transformer-based PPAN/VideoMAE reimplementation PianoVal precision/recall/F1,"P=85.2, R=59.98, F1=70.4",publication/results/thesis_results.csv,Tables 3 and 4,prev/thesis_text.txt lines 854-882
+Sight to Sound reimplementation PianoVal precision/recall/F1,"P=23.0, R=35.91, F1=28.04",publication/results/thesis_results.csv,Tables 3 and 4,prev/thesis_text.txt lines 854-882
+Audeo reimplementation PianoVal precision/recall/F1,"P=33.95, R=6.7, F1=11.24",publication/results/thesis_results.csv,Tables 3 and 4,prev/thesis_text.txt lines 854-882
+VPT-Net stage 1 PianoVal precision/recall/F1,"P=71.55, R=78.49, F1=74.86",publication/results/thesis_results.csv,Tables 3 and 4,prev/thesis_text.txt lines 854-882
+VPT-Net final PianoVal precision/recall/F1,"P=75.99, R=79.72, F1=77.81",publication/results/thesis_results.csv,Tables 3 and 4,prev/thesis_text.txt lines 854-882
+Edwards et al. audio baseline PianoVal precision/recall/F1,"P=86.19, R=88.04, F1=87.11",publication/results/thesis_results.csv,Tables 3 and 4,prev/thesis_text.txt lines 854-882
+Released PPAN checkpoint on PianoVal precision/recall/F1,"P=71.8521, R=77.1357, F1=74.4002",publication/results/ppan_pianoval_eval.csv,Table 5,nan
+PPAN corrected -2 plus PPAN augmentations on PianoYT test precision/recall/F1,"P=78.9524, R=63.8259, F1=70.5878",publication/results/rocket_ppan_shift_minus2_aug_review/README.md,Table 5,Final fair thesis-style PPAN row
+PPAN corrected -2 plus PPAN augmentations on PianoVal precision/recall/F1,"P=94.9476, R=59.1792, F1=72.913",publication/results/rocket_ppan_shift_minus2_aug_review/README.md,Table 5,Final fair thesis-style PPAN OOD row
+Transformer-based GFLOPs/training/params/inference,135.24 GFLOPs; 33.26 h; 86.295M; 18.4 fps,Masters_Thesis_Karl_Raud-1.pdf Table 2,Table 2,
+Sight to Sound GFLOPs/training/params/inference,9.63 GFLOPs; 19.3 h; 11.986M; 210.2 fps,Masters_Thesis_Karl_Raud-1.pdf Table 2,Table 2,
+Audeo GFLOPs/training/params/inference,5.24 GFLOPs; 10 h; 12.718M; 413.4 fps,Masters_Thesis_Karl_Raud-1.pdf Table 2,Table 2,
+VPT-Net GFLOPs/training/params/inference,9.77 GFLOPs; 10.52 h; 1.693M; 108.7 fps,Masters_Thesis_Karl_Raud-1.pdf Table 2,Table 2,
+VPT-Net parameter count exact,"1,693,298",publication/results/submission_progress_results_2026-07-04.csv,Abstract; Efficiency discussion,
+PPAN parameter count exact,"21,947,696",publication/results/submission_progress_results_2026-07-04.csv,Abstract; Efficiency discussion,
+PPAN GFLOPs,19.4652,publication/results/submission_progress_results_2026-07-04.csv,Abstract; Efficiency discussion,
+PPAN training time,16.8671 h,publication/results/rocket_ppan_shift_minus2_aug_review/README.md,Efficiency discussion,
+PPAN parameter ratio over VPT-Net,12.96x,computed from traced parameter counts,Efficiency discussion,
+PPAN GFLOPs ratio over VPT-Net,1.99x,computed from traced GFLOPs,Efficiency discussion,

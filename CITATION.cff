@@ -1,15 +1,24 @@
 cff-version: 1.2.0
-message: "If you use this code or PianoVal materials, please cite the article and dataset."
-title: "VPT-Net: An Efficient High-Resolution CNN for Visual Piano Transcription"
+message: "If you use this code, please cite the article. If you use PianoVal, also cite the Zenodo dataset."
+title: "VPT-Net code for visual piano transcription"
 authors:
   - family-names: Raud
     given-names: Karl
+    orcid: "https://orcid.org/0009-0009-9466-9090"
   - family-names: Pinheiro
     given-names: Victor Henrique Cabral
     orcid: "https://orcid.org/0000-0003-1112-2620"
-  - family-names: Alves de Lima
-    given-names: Bruno Rucy Carneiro
+  - family-names: Lima
+    given-names: Bruno Rucy Carneiro Alves de
     orcid: "https://orcid.org/0000-0002-2679-6639"
 year: 2026
 license: MIT
 repository-code: "https://github.com/feudalz/vpt-net-pianoval"
+references:
+  - type: dataset
+    title: "PianoVal Dataset"
+    authors:
+      - family-names: Raud
+        given-names: Karl
+    doi: "10.5281/zenodo.21274308"
+    url: "https://zenodo.org/records/21274308"

@@ -2,3 +2,10 @@ mir_eval
 numpy
 scipy
 torch
+torchvision
+opencv-python
+mido
+tqdm
+albumentations
+transformers
+h5py

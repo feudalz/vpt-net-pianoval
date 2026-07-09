@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import numpy as np
 import mir_eval
+from scipy.ndimage import gaussian_filter1d
 
 
 def find_runs(x):
@@ -19,8 +20,12 @@ def find_runs(x):
     return run_values, run_starts, run_lengths
 
 
-def postprocess_preds(preds, threshold=0.8, trunc_runs=True):
+def postprocess_preds(preds, threshold=0.8, gaussian_radius=None, gaussian_sigma=None, trunc_runs=True):
     preds = preds.copy()
+    if gaussian_radius is not None or gaussian_sigma is not None:
+        sigma = 1 if gaussian_sigma is None else gaussian_sigma
+        for key in range(preds.shape[1]):
+            preds[:, key] = gaussian_filter1d(preds[:, key], sigma=sigma, radius=gaussian_radius)
     preds[preds < threshold] = 0
     preds[preds >= threshold] = 1
     if trunc_runs:
